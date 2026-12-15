@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #222;
+  padding: 20px;
+}
+
+.site-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.site-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.chat-container {
+  max-width: 640px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  /* TODO (Lecture 4): Use Flexbox (display: flex; flex-direction: column;) and set a height */
+}
+
+.chat-messages {
+  min-height: 240px;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  /* TODO (Lecture 4): Make this area grow to fill space and scroll vertically (overflow-y: auto) */
+}
+
+.message {
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  max-width: 80%;
+}
+
+.bot-message {
+  background-color: #e9eef6;
+  /* TODO (Lecture 4): Align bot messages to the left */
+}
+
+.user-message {
+  background-color: #d1e7dd;
+  /* TODO (Lecture 4): Align user messages to the right */
+}
+
+.example-questions {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.example-questions ul {
+  list-style: none;
+  margin-top: 4px;
+  /* TODO (Lecture 4): Arrange example questions cleanly with Flexbox */
+}
+
+.chat-input-area {
+  /* TODO (Lecture 4): Use Flexbox to place #user-input and #send-btn side by side */
+}
+
+#user-input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  /* TODO (Lecture 4): Make the input grow to fill available width (flex: 1) */
+}
+
+#send-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}

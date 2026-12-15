@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie &amp; Series Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Movie &amp; Series Guide</h1>
+    <p>Ask me about movies and series in the catalog.</p>
+  </header>
+
+  <main class="chat-container">
+    <section id="chat-messages" class="chat-messages" aria-label="Chat messages">
+      <div class="message bot-message">
+        <p>Hi! I'm your Movie &amp; Series Guide. Ask me a question to get started.</p>
+      </div>
+    </section>
+
+    <section class="example-questions" aria-label="Example questions">
+      <p class="examples-label">Try asking:</p>
+      <ul>
+        <li>"Hello"</li>
+        <li>"Tell me about Inception"</li>
+        <li>"What sci-fi movies do you have?"</li>
+      </ul>
+    </section>
+
+    <!-- TODO (Lecture 4): Improve or adjust this form/layout as needed for Flexbox -->
+    <form id="chat-form" class="chat-input-area">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Type a message..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+  </main>
+
+  <script src="catalog.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

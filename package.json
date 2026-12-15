@@ -1,0 +1,10 @@
+{
+  "name": "movie-series-chatbot-starter",
+  "version": "1.0.0",
+  "description": "Incomplete build-along starter project for Lectures 4-10.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
