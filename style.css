@@ -6,7 +6,11 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f9;
+  background-color: #101827;
+  background-image: url("PASTE_IMAGE_URL_HERE");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: #222;
   padding: 20px;
 }
@@ -28,7 +32,10 @@ body {
   border: 1px solid #ddd;
   border-radius: 8px;
   padding: 16px;
+
   /* TODO (Lecture 4): Use Flexbox (display: flex; flex-direction: column;) and set a height */
+
+  /* TODO (Lecture 4): Replace the solid background and border with a glass effect */
 }
 
 .chat-messages {
@@ -37,6 +44,7 @@ body {
   border: 1px solid #eee;
   border-radius: 6px;
   margin-bottom: 12px;
+
   /* TODO (Lecture 4): Make this area grow to fill space and scroll vertically (overflow-y: auto) */
 }
 
@@ -48,12 +56,15 @@ body {
 }
 
 .bot-message {
-  background-color: #e9eef6;
+  background-color: #2d415c;
+
   /* TODO (Lecture 4): Align bot messages to the left */
 }
 
 .user-message {
-  background-color: #d1e7dd;
+  background-color: #b91c1c;
+  color: #ffffff;
+
   /* TODO (Lecture 4): Align user messages to the right */
 }
 
@@ -66,6 +77,7 @@ body {
 .example-questions ul {
   list-style: none;
   margin-top: 4px;
+
   /* TODO (Lecture 4): Arrange example questions cleanly with Flexbox */
 }
 
@@ -78,6 +90,7 @@ body {
   border: 1px solid #ccc;
   border-radius: 6px;
   font-size: 1rem;
+
   /* TODO (Lecture 4): Make the input grow to fill available width (flex: 1) */
 }
 
@@ -85,7 +98,7 @@ body {
   padding: 10px 16px;
   border: none;
   border-radius: 6px;
-  background-color: #2563eb;
+  background-color: #c62828;
   color: #ffffff;
   font-size: 1rem;
   cursor: pointer;
